@@ -447,7 +447,7 @@ psutil==7.0.0
     #   multi-llm-chat
 py-cpuinfo==9.0.0
     # via pytest-benchmark
-pyarrow==23.0.1
+pyarrow==26.0.1
     # via
     #   multi-llm-chat
     #   nlp

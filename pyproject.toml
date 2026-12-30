@@ -68,7 +68,7 @@ dependencies = [
     "pluggy==1.5.0",
     "propcache==0.2.1",
     "psutil==7.0.0",
-    "pyarrow==23.0.1",
+    "pyarrow==26.0.1",
     "pyasn1==0.6.5",
     "pyasn1-modules==0.4.1",
     "pydantic==2.12.5",
